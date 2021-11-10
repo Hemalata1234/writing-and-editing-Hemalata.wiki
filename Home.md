@@ -3,7 +3,7 @@
 
 2 [ Subtitle ](subtitle-of-my-topic) 
 
-3 [Diagrams ] ( diagrams of my topic) 
+3 [Diagrams ](diagrams-of-my-topic) 
 
 
 
@@ -23,6 +23,15 @@ SR NO |Name |page no |
 ![pea cocks](https://github.com/Hemalata1234/writing-and-editing-Hemalata/blob/main/WhatsApp%20Image%202021-11-08%20at%2018.22.35.jpeg)
 
 [gaikwad.hemalata@gmail.com](mailtogaikwad.hemalata@gmail.com)
+
+# Table of contents
+1 [Title](Title-of-my-topic)
+
+2 [Subtitle](Subtitle-of-my-topic)
+
+3 [Diagrams](Diagrams-of-my-topic)
+
+4 [Conclusion](conclusion-of-my-topic)
 
 
 
